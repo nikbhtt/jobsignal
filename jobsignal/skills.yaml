@@ -1,0 +1,58 @@
+# Canonical skill -> aliases. Short or ambiguous names are case-sensitive.
+languages:
+  - {name: Python}
+  - {name: SQL}
+  - {name: Java}
+  - {name: JavaScript, aliases: [JS]}
+  - {name: TypeScript}
+  - {name: Go, aliases: [Golang], case_sensitive: true}
+  - {name: Scala}
+  - {name: R, case_sensitive: true}
+  - {name: C++}
+  - {name: Rust}
+data:
+  - {name: pandas}
+  - {name: PySpark, aliases: [Spark, Apache Spark]}
+  - {name: Airflow, aliases: [Apache Airflow]}
+  - {name: dbt}
+  - {name: Kafka, aliases: [Apache Kafka]}
+  - {name: Snowflake}
+  - {name: Databricks}
+  - {name: BigQuery}
+  - {name: Redshift, aliases: [Amazon Redshift]}
+  - {name: PostgreSQL, aliases: [Postgres]}
+  - {name: DuckDB}
+  - {name: Power BI, aliases: [PowerBI]}
+  - {name: Tableau}
+ai:
+  - {name: LLM, aliases: [LLMs, large language models]}
+  - {name: RAG, aliases: [retrieval-augmented generation, retrieval augmented generation], case_sensitive: true}
+  - {name: LangChain}
+  - {name: LangGraph}
+  - {name: PyTorch}
+  - {name: TensorFlow}
+  - {name: scikit-learn, aliases: [sklearn]}
+  - {name: Vector databases, aliases: [vector database, vector DB, pgvector, Pinecone, Weaviate]}
+  - {name: NLP, aliases: [natural language processing], case_sensitive: true}
+  - {name: Computer vision, aliases: [OpenCV]}
+backend:
+  - {name: FastAPI}
+  - {name: Django}
+  - {name: Flask}
+  - {name: Node.js, aliases: [NodeJS]}
+  - {name: REST APIs, aliases: [REST API, RESTful]}
+  - {name: GraphQL}
+  - {name: Redis}
+cloud_devops:
+  - {name: AWS, aliases: [Amazon Web Services], case_sensitive: true}
+  - {name: Azure, aliases: [Microsoft Azure]}
+  - {name: GCP, aliases: [Google Cloud]}
+  - {name: Docker}
+  - {name: Kubernetes, aliases: [k8s]}
+  - {name: Terraform}
+  - {name: CI/CD, aliases: [GitHub Actions, Jenkins, GitLab CI]}
+  - {name: Linux}
+security:
+  - {name: SIEM, case_sensitive: true}
+  - {name: IAM, aliases: [identity and access management], case_sensitive: true}
+  - {name: OWASP, case_sensitive: true}
